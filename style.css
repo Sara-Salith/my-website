@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: #2d6cdf;
+    padding: 20px;
+    text-align: center;
+}
+
+.title {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.profile-box {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.info-box, .resume-section {
+    width: 650px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2d6cdf;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+.btn, .btn-secondary, .back-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.btn {
+    background: #2d6cdf;
+    color: white;
+}
+
+.btn-secondary {
+    background: #333;
+    color: white;
+}
+
+.back-btn {
+    background: #2d6cdf;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.btn:hover, .btn-secondary:hover, .back-btn:hover {
+    opacity: 0.8;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
